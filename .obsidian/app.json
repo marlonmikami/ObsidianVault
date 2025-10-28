@@ -1,0 +1,10 @@
+{
+  "promptDelete": false,
+  "showInlineTitle": false,
+  "attachmentFolderPath": "/",
+  "newFileLocation": "current",
+  "alwaysUpdateLinks": true,
+  "readableLineLength": true,
+  "showLineNumber": false,
+  "spellcheck": true
+}
